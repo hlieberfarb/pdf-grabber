@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Grabber</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>PDF Grabber</h1>
+    <p class="subtitle">Paste a link, get a PDF</p>
+
+    <form id="grab-form">
+      <label for="url">Document URL</label>
+      <input type="url" id="url" placeholder="https://docsend.com/view/..." required autofocus>
+
+      <details id="auth-section">
+        <summary>Authentication (optional)</summary>
+        <div class="auth-fields">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Password">
+        </div>
+      </details>
+
+      <button type="submit" id="grab-btn">Grab PDF</button>
+    </form>
+
+    <div id="progress-container" class="hidden">
+      <div id="progress-bar"></div>
+    </div>
+    <p id="status"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
